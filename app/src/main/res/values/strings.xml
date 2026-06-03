@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AdKiller</string>
+    <string name="accessibility_service_description">AdKiller 无障碍服务，用于自动检测和跳过应用中的广告。\n\n此服务会监听屏幕内容变化，在检测到广告跳过按钮时自动点击，帮助您快速跳过开屏广告和关闭弹窗广告。\n\n本服务不会收集任何个人信息，所有规则仅在本地运行。</string>
+
+    <!-- Main Activity -->
+    <string name="service_status">服务状态</string>
+    <string name="service_running">服务运行中</string>
+    <string name="service_stopped">服务未启动</string>
+    <string name="enable_service">启用无障碍服务</string>
+    <string name="today_stats">今日统计</string>
+    <string name="skipped_count">已跳过 %d 次</string>
+    <string name="rules_title">规则管理</string>
+    <string name="no_rules">暂无规则，点击右下角添加</string>
+    <string name="add_rule">添加规则</string>
+    <string name="import_rules">导入规则</string>
+    <string name="export_rules">导出规则</string>
+    <string name="settings">设置</string>
+
+    <!-- Rule Editor -->
+    <string name="rule_name">规则名称</string>
+    <string name="rule_name_hint">例如：跳过某App开屏广告</string>
+    <string name="target_app">目标应用</string>
+    <string name="target_app_all">所有应用（通配）</string>
+    <string name="rule_type">规则类型</string>
+    <string name="rule_type_splash">开屏广告</string>
+    <string name="rule_type_popup">弹窗广告</string>
+    <string name="conditions">匹配条件</string>
+    <string name="add_condition">添加条件</string>
+    <string name="condition_logic">条件逻辑</string>
+    <string name="logic_any">任一匹配（OR）</string>
+    <string name="logic_all">全部匹配（AND）</string>
+    <string name="action">执行动作</string>
+    <string name="action_click">点击目标</string>
+    <string name="action_click_parent">点击父级</string>
+    <string name="action_back">返回关闭</string>
+    <string name="priority">优先级</string>
+    <string name="priority_hint">数值越大优先级越高，默认100</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+
+    <!-- Condition fields -->
+    <string name="field_text">文本内容</string>
+    <string name="field_view_id">控件ID</string>
+    <string name="field_description">内容描述</string>
+    <string name="field_class_name">控件类型</string>
+
+    <!-- Operators -->
+    <string name="op_equals">等于</string>
+    <string name="op_contains">包含</string>
+    <string name="op_regex">正则匹配</string>
+    <string name="op_starts_with">开头是</string>
+    <string name="op_ends_with">结尾是</string>
+
+    <!-- Dialogs -->
+    <string name="confirm_delete">确认删除</string>
+    <string name="confirm_delete_msg">确定要删除规则「%s」吗？</string>
+    <string name="import_confirm">确认导入</string>
+    <string name="import_confirm_msg">发现 %d 条规则，是否导入？</string>
+    <string name="import_success">成功导入 %d 条规则</string>
+    <string name="import_failed">导入失败：%s</string>
+    <string name="export_success">规则导出成功</string>
+    <string name="export_failed">导出失败</string>
+    <string name="rule_saved">规则已保存</string>
+    <string name="rule_deleted">规则已删除</string>
+    <string name="error_invalid_rule">请填写完整规则信息</string>
+
+    <!-- 节点抓取 / 警告 -->
+    <string name="capture_foreground">抓取前台界面节点</string>
+    <string name="capture_title">抓取节点</string>
+    <string name="capture_idle">点击下方按钮开始抓取</string>
+    <string name="capture_arm">开始抓取（4秒后）</string>
+    <string name="capture_now">立即抓取</string>
+    <string name="capture_need_service">请先在系统设置中启用 AdKiller 无障碍服务</string>
+    <string name="warn_wildcard">提示：当前包含通配（所有应用）规则，包名过滤已关闭，监听范围更广可能略微增加功耗。如追求最低功耗，请将规则改为指定应用。</string>
+</resources>
